@@ -10,7 +10,7 @@ on:
 
 env:
   AWS_REGION: us-east-1
-  ECR_REGISTRY: 096644267491.dkr.ecr.us-east-1.amazonaws.com
+  ECR_REGISTRY: 136318467005.dkr.ecr.us-east-1.amazonaws.com
   ECR_REPOSITORY: netsbiz-adminportal-backend
 
 jobs:
